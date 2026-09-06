@@ -5,11 +5,6 @@ Engineering, Jeju National University (Jeju, Korea). Presents the lab's
 research areas, publications, people, news and gallery to prospective
 students and collaborators.
 
-> **Screenshot:** _not yet captured — this repo has no live deployment._
-> Run `npm run dev` and capture `http://localhost:3000`, save it to
-> `docs/screenshot.png`, then replace this block with:
-> `![Home page](docs/screenshot.png)`
-
 ## What's in it
 
 - **Research, Publications, Team, News, Gallery and Contact** pages, each
